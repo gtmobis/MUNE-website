@@ -1,0 +1,804 @@
+﻿<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MUNE — SAVIT-BAG | Spend Smart, Live Better</title>
+  <meta name="description" content="불필요한 소비는 덜어내고 합리적 가치만 담는 MUNE의 스마트 장바구니 SAVIT-BAG 신제품 쇼케이스." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard/dist/web/static/pretendard.css" />
+  <link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+<body>
+  <!-- Browser-style Top Tab Bar + Brand Header -->
+  <header class="top-chrome">
+    <div class="container chrome-tabs-row">
+      <div class="browser-tabs" role="tablist" aria-label="사이트 모드 전환">
+        <button type="button" class="browser-tab active" role="tab" aria-selected="true" data-maintab="product" id="tabBtnProduct">
+          <span class="tab-dot"></span>
+          <span class="tab-label">SAVIT-BAG 제품 소개</span>
+        </button>
+        <button type="button" class="browser-tab" role="tab" aria-selected="false" data-maintab="presentation" id="tabBtnPresentation">
+          <span class="tab-icon" aria-hidden="true">▣</span>
+          <span class="tab-label">발표 자료 (PPT)</span>
+        </button>
+      </div>
+      <div class="chrome-brand-mini">
+        <span class="mini-wordmark">MUNE</span>
+        <span class="mini-slogan">Spend Smart, Live Better</span>
+      </div>
+    </div>
+
+    <!-- Product Sub-Navigation (Only visible in Product Tab) -->
+    <div class="sub-nav-bar" id="productSubNav">
+      <div class="container sub-nav-inner">
+        <a href="#top" class="brand-lockup" aria-label="MUNE SAVIT-BAG 맨 위로">
+          <span class="brand-wordmark">MUNE</span>
+          <span class="brand-sep"></span>
+          <span class="brand-product">SAVIT-BAG</span>
+        </a>
+        <nav class="main-nav" aria-label="제품 섹션 바로가기">
+          <a href="#intro">제품 소개</a>
+          <a href="#viewer-3d">3D 360° 보기</a>
+          <a href="#hardware">스캐너 · 디스플레이</a>
+          <a href="#how-to-use">사용법 &amp; 라이브 체험</a>
+          <a href="#keyring-studio">키링 꾸미기</a>
+          <a href="#app-demo">스마트폰 앱</a>
+        </nav>
+        <a href="#edition-summary" class="btn-nav-pill">단일 구성 보기</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- =========================================================
+       TAB 1: PRODUCT SHOWCASE
+  ========================================================== -->
+  <main id="panelProduct" class="main-panel active" role="tabpanel" aria-labelledby="tabBtnProduct">
+    <!-- 1. Hero Section (Clean Base Bag ONLY: no display, no keyrings) -->
+    <section class="hero-section" id="top">
+      <div class="container hero-layout">
+        <div class="hero-text-col">
+          <div class="hero-badge-row">
+            <span class="pill-badge">MUNE SMART SHOPPING BAG</span>
+            <span class="pill-slogan">Spend Smart, Live Better</span>
+          </div>
+          <h1 class="hero-title">
+            현명한 소비,<br />
+            더 나은 삶의 시작<br />
+            <span class="title-highlight">MUNE SAVIT-BAG</span>
+          </h1>
+          <p class="hero-lead">
+            소비 습관 개선을 위해 기획된 스마트 쇼핑 제품입니다. 상품을 가방에 넣는 순간 가격과 총 지출 금액을 실시간으로 확인하고, 쇼핑 목록과 예산을 함께 관리할 수 있도록 도와줍니다. 불필요한 지출을 줄이고 계획적이고 합리적인 소비를 시작해 보세요.
+          </p>
+
+          <div class="hero-feature-pills">
+            <span class="feat-pill">가방 내부 바코드 스캐너</span>
+            <span class="feat-pill">탈부착 클립형 디스플레이</span>
+            <span class="feat-pill">스마트폰 마트 앱 연동</span>
+          </div>
+
+          <div class="hero-cta-group">
+            <a href="#viewer-3d" class="btn-primary-round">3D로 360° 살펴보기</a>
+            <a href="#how-to-use" class="btn-outline-round">디스플레이 라이브 체험</a>
+          </div>
+        </div>
+
+        <div class="hero-visual-col">
+          <div class="hero-stage">
+            <div class="hero-stage-head">
+              <span class="stage-tag">BASE EDITION · 기본 외형</span>
+              <span class="stage-note">디스플레이·키링 미장착 기본 모습</span>
+            </div>
+            <div class="hero-image-box">
+              <img id="heroBaseImg" src="assets/img/bag-base-front.png" alt="MUNE SAVIT-BAG 기본 가방 정면 이미지" />
+            </div>
+            <div class="hero-view-tabs" role="tablist" aria-label="기본 가방 각도 보기">
+              <button type="button" class="hero-view-btn active" data-src="assets/img/bag-base-front.png" data-note="기본 정면 · 나일론 퀼팅 &amp; 가죽 라벨">기본 정면</button>
+              <button type="button" class="hero-view-btn" data-src="assets/img/bag-base-open.png" data-note="내부 오픈 · 상단 바코드 스캐너 내장">내부 스캐너</button>
+              <button type="button" class="hero-view-btn" data-src="assets/img/bag-base-34.png" data-note="측면 쿼터 뷰 · 네오프렌 핸들 &amp; 사이드 포켓">쿼터 뷰</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. Brand & Product Philosophy + Materials & Colors (Alarmo-style clean cards) -->
+    <section class="section-block bg-cream" id="intro">
+      <div class="container">
+        <div class="section-head-center">
+          <span class="eyebrow-tag">BRAND &amp; IDENTITY</span>
+          <h2 class="section-heading">덜어낸 자리에 채우는 새로운 가치</h2>
+          <p class="section-desc">
+            MUNE의 철학과 SAVIT-BAG의 기획 의도를 바탕으로, 매일 들고 싶은 디자인과 실용적인 소재를 담았습니다.
+          </p>
+        </div>
+
+        <!-- Naming Meaning -->
+        <div class="naming-grid">
+          <article class="alarmo-card naming-card">
+            <span class="card-kicker">BRAND NAME</span>
+            <div class="naming-formula">
+              <span>Mute</span><span class="op">+</span><span>New</span><span class="op">=</span><strong>MUNE</strong>
+            </div>
+            <p class="card-body">
+              복잡하고 불필요한 요소는 줄이고(Mute), 일상에 꼭 필요한 새로운 가치(New)를 만든다는 의미를 담은 브랜드입니다.
+            </p>
+          </article>
+
+          <article class="alarmo-card naming-card">
+            <span class="card-kicker">PRODUCT NAME</span>
+            <div class="naming-formula">
+              <span>Save</span><span class="op">+</span><span>It</span><span class="op">=</span><strong>SAVIT-BAG</strong>
+            </div>
+            <p class="card-body">
+              장보는 순간마다 지출을 직관적으로 확인해 합리적인 소비 습관을 형성하고, 불필요한 지출을 줄여주는(Save it) 스마트 장바구니입니다.
+            </p>
+          </article>
+        </div>
+
+        <!-- Design, Materials & Differentiation -->
+        <div class="material-grid">
+          <article class="alarmo-card material-card">
+            <div class="mat-num">01</div>
+            <h3>나일론 퀼팅 본체</h3>
+            <p>가볍고 탄탄한 나일론 퀼팅 재질로 제작해 물건을 담아도 형태가 깔끔하게 유지되며, 생활 오염에도 부담 없이 사용할 수 있습니다.</p>
+          </article>
+          <article class="alarmo-card material-card">
+            <div class="mat-num">02</div>
+            <h3>네오프렌 손잡이</h3>
+            <p>장보기로 무게가 늘어나도 손과 어깨에 무리가 가지 않도록 도톰하고 부드러운 네오프렌 소재를 손잡이에 적용했습니다.</p>
+          </article>
+          <article class="alarmo-card material-card">
+            <div class="mat-num">03</div>
+            <h3>가죽 MUNE 라벨</h3>
+            <p>가방 오른쪽 하단에 고급 가죽 라벨을 더해 스마트 기기가 아닌 세련된 데일리 토트백의 감성을 완성했습니다.</p>
+          </article>
+          <article class="alarmo-card material-card">
+            <div class="mat-num">04</div>
+            <h3>숨겨진 스마트 구조</h3>
+            <p>일상 외출에서는 일반 가방처럼 가볍게 들고, 장을 볼 때만 내부 바코드 스캐너와 클립 디스플레이로 스마트 쇼핑을 시작할 수 있습니다.</p>
+          </article>
+        </div>
+
+        <!-- 4 Bag Colors -->
+        <div class="color-palette-panel">
+          <div class="palette-copy">
+            <span class="eyebrow-tag">COLOR LINEUP · 4 COLORS</span>
+            <h3>일상에 부드럽게 스며드는 4가지 컬러</h3>
+            <p>
+              부드러운 아이보리부터 차분한 딥 블루, 산뜻한 스카이 블루와 파스텔 블루까지 4가지 컬러 톤으로 조화롭게 구성했습니다. 아래 3D 뷰어에서 각 컬러를 가방에 직접 적용해 보세요.
+            </p>
+          </div>
+          <div class="color-swatches-row">
+            <div class="color-chip">
+              <span class="chip-dot" style="background:#f9f4ea; border-color:#dfd6c5;"></span>
+              <div>
+                <strong>크림 아이보리</strong>
+                <code>#F9F4EA</code>
+              </div>
+            </div>
+            <div class="color-chip">
+              <span class="chip-dot" style="background:#364C84;"></span>
+              <div>
+                <strong>딥 블루</strong>
+                <code>#364C84</code>
+              </div>
+            </div>
+            <div class="color-chip">
+              <span class="chip-dot" style="background:#9DB0E0;"></span>
+              <div>
+                <strong>스카이 블루</strong>
+                <code>#9DB0E0</code>
+              </div>
+            </div>
+            <div class="color-chip">
+              <span class="chip-dot" style="background:#C5D1EB;"></span>
+              <div>
+                <strong>페일 블루</strong>
+                <code>#C5D1EB</code>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. 3D 360-Degree Product Viewer (Bag Body) -->
+    <section class="section-block" id="viewer-3d">
+      <div class="container">
+        <div class="section-head-center">
+          <span class="eyebrow-tag">3D 360° PRODUCT VIEWER</span>
+          <h2 class="section-heading">3D로 360° 돌려보며 확인하는 SAVIT-BAG</h2>
+          <p class="section-desc">
+            마우스나 터치로 가방을 자유롭게 회전해 보세요. 4가지 컬러 변경은 물론, 내부 바코드 스캐너 위치와 클립형 디스플레이 결합 모습까지 입체적으로 확인할 수 있습니다.
+          </p>
+        </div>
+
+        <div class="viewer3d-card">
+          <div class="viewer3d-stage">
+            <canvas id="bag3dCanvas" aria-label="SAVIT-BAG 3D 360도 모델 뷰어"></canvas>
+            <div class="viewer3d-hint">드래그하여 360° 회전 · 스크롤로 확대/축소</div>
+            <div class="viewer3d-angles">
+              <button type="button" class="v-angle-btn active" data-bag-angle="front">정면</button>
+              <button type="button" class="v-angle-btn" data-bag-angle="side">측면</button>
+              <button type="button" class="v-angle-btn" data-bag-angle="back">후면</button>
+              <button type="button" class="v-angle-btn" data-bag-angle="inside">내부 스캐너</button>
+            </div>
+          </div>
+
+          <div class="viewer3d-controls">
+            <div class="ctrl-group">
+              <span class="ctrl-label">장바구니 컬러 선택 (4종)</span>
+              <div class="bag-color-picker" id="bagColorPicker">
+                <button type="button" class="color-select-btn active" data-color="#f9f4ea" data-handle="#9DB0E0" data-name="크림 아이보리">
+                  <span class="swatch-preview" style="background:#f9f4ea; border-color:#d8cebc;"></span>
+                  <span>#F9F4EA 아이보리</span>
+                </button>
+                <button type="button" class="color-select-btn" data-color="#364C84" data-handle="#C5D1EB" data-name="딥 블루">
+                  <span class="swatch-preview" style="background:#364C84;"></span>
+                  <span>#364C84 딥 블루</span>
+                </button>
+                <button type="button" class="color-select-btn" data-color="#9DB0E0" data-handle="#f9f4ea" data-name="스카이 블루">
+                  <span class="swatch-preview" style="background:#9DB0E0;"></span>
+                  <span>#9DB0E0 스카이 블루</span>
+                </button>
+                <button type="button" class="color-select-btn" data-color="#C5D1EB" data-handle="#364C84" data-name="페일 블루">
+                  <span class="swatch-preview" style="background:#C5D1EB;"></span>
+                  <span>#C5D1EB 페일 블루</span>
+                </button>
+              </div>
+            </div>
+
+            <div class="ctrl-group">
+              <span class="ctrl-label">클립형 디스플레이 장착 상태</span>
+              <div class="toggle-row">
+                <button type="button" class="mode-pill active" id="bagDisplayOffBtn">기본 가방만 보기</button>
+                <button type="button" class="mode-pill" id="bagDisplayOnBtn">디스플레이 끼워서 보기</button>
+              </div>
+            </div>
+
+            <div class="ctrl-group">
+              <span class="ctrl-label">자동 회전</span>
+              <button type="button" class="mode-pill" id="bagAutoSpinBtn">360° 자동 회전 켜기</button>
+            </div>
+
+            <div class="viewer-spec-box">
+              <h4>외형 및 소재 포인트</h4>
+              <ul>
+                <li><strong>나일론 퀼팅:</strong> 입체 퀼팅 패턴의 넉넉한 수납 본체</li>
+                <li><strong>네오프렌 핸들:</strong> 실버 D링으로 연결된 푹신한 손잡이</li>
+                <li><strong>가죽 라벨:</strong> 우측 하단 브라운 레더 MUNE 패치</li>
+                <li><strong>사이드 포켓:</strong> 양쪽 텀블러·소지품 보관용 오픈 포켓</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. Hardware Details: Built-in Barcode Scanner & Clip Display (Clean base photos) -->
+    <section class="section-block bg-pale" id="hardware">
+      <div class="container">
+        <div class="section-head-center">
+          <span class="eyebrow-tag">HARDWARE ARCHITECTURE</span>
+          <h2 class="section-heading">넣기만 하면 스캔되고, 한눈에 확인되는 구조</h2>
+          <p class="section-desc">
+            가방 내부의 내장 바코드 스캐너와 가방 테두리에 끼우는 클립형 디스플레이의 상세 구조를 살펴보세요.
+          </p>
+        </div>
+
+        <div class="hw-split-list">
+          <!-- Row 1: Built-in Scanner (Base bag without keyring/display) -->
+          <article class="hw-feature-card">
+            <div class="hw-media-col">
+              <div class="hw-photo-main">
+                <img src="assets/img/bag-base-open.png" alt="키링과 디스플레이가 없는 기본 가방 내부 상단 바코드 스캐너" />
+              </div>
+              <div class="hw-photo-sub">
+                <img src="assets/img/scanner-closeup.png" alt="가방 안쪽 상단 일체형 바코드 스캐너 클로즈업" />
+                <span>안쪽 상단 일체형 바코드 스캐너</span>
+              </div>
+            </div>
+            <div class="hw-text-col">
+              <span class="hw-step-badge">HARDWARE 01 · 내장 바코드 스캐너</span>
+              <h3>손에 쥘 필요 없이, 가방에 넣는 순간 자동 인식</h3>
+              <p>
+                가방 안쪽 상단에 바코드 스캐너가 일체형으로 부착되어 있습니다. 별도로 휴대폰을 꺼내거나 스캐너를 들 필요 없이, 상품을 가방 안으로 넣는 동작만으로 바코드를 빠르게 인식합니다.
+              </p>
+              <ul class="clean-check-list">
+                <li>가방 안감과 자연스럽게 어우러지는 슬림 매립형 디자인</li>
+                <li>상품 투입과 동시에 품목·가격·할인 여부를 즉시 전송</li>
+                <li>충격에 강한 하우징으로 장보기 중 파손 걱정 최소화</li>
+              </ul>
+            </div>
+          </article>
+
+          <!-- Row 2: Clip Display on Bag (Bag + Display, no keyring) -->
+          <article class="hw-feature-card reverse">
+            <div class="hw-media-col">
+              <div class="hw-photo-main">
+                <img src="assets/img/bag-display-34.png" alt="기본 가방에 클립형 디스플레이만 장착한 모습" />
+              </div>
+              <div class="hw-photo-trio">
+                <figure>
+                  <img src="assets/img/bag-display-front-on.png" alt="정면 상단에 디스플레이 장착" />
+                  <figcaption>정면 장착</figcaption>
+                </figure>
+                <figure>
+                  <img src="assets/img/bag-display-side.webp" alt="측면에서 본 클립 결합 구조" />
+                  <figcaption>클립 결합</figcaption>
+                </figure>
+                <figure>
+                  <img src="assets/img/bag-display-pocket-on.png" alt="사이드 포켓 상단에 디스플레이 장착" />
+                  <figcaption>사이드 장착</figcaption>
+                </figure>
+              </div>
+            </div>
+            <div class="hw-text-col">
+              <span class="hw-step-badge">HARDWARE 02 · 클립형 디스플레이</span>
+              <h3>원하는 위치에 끼우고, 시선에 맞게 각도 조절</h3>
+              <p>
+                가로 6cm × 세로 6.3cm의 한눈에 들어오는 직사각형 디스플레이를 가방 상단이나 사이드 포켓, 마트 카트 손잡이에 간편하게 끼워 사용할 수 있습니다.
+              </p>
+              <ul class="clean-check-list">
+                <li><strong>상하 각도 조절 &amp; 360° 회전:</strong> 걷거나 카트를 밀 때도 편안한 시야각</li>
+                <li><strong>직관적 화면 구성:</strong> 실시간 제품 가격, 체크리스트, 예산 초과·중복 경고</li>
+                <li><strong>USB Type-C 충전:</strong> 제품 밑면 C타입 충전 단자로 간편한 유선 충전</li>
+              </ul>
+              <div class="mechanism-strip">
+                <img src="assets/img/display-mechanism.png" alt="클립형 디스플레이 정면, 측면, 후면 클립 및 상하 각도 조절 구조" />
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. Step-by-Step Display Usage + 3D Display 360 Viewer (with USB-C bottom!) + Live Experience -->
+    <section class="section-block" id="how-to-use">
+      <div class="container">
+        <div class="section-head-center">
+          <span class="eyebrow-tag">HOW IT WORKS · LIVE EXPERIENCE</span>
+          <h2 class="section-heading">디스플레이 사용법과 3D · 라이브 체험</h2>
+          <p class="section-desc">
+            스캔부터 실시간 예산 관리까지 3단계 흐름을 따라 상품을 눌러보세요. 가운데 3D 디스플레이를 직접 돌려보며 앞·뒤·옆면과 밑면 C타입 충전 단자까지 확인할 수 있습니다.
+          </p>
+        </div>
+
+        <!-- Step-by-step Explainer Cards (Requested 3 Steps) -->
+        <div class="usage-steps-bar">
+          <div class="usage-step-item">
+            <span class="u-num">STEP 1</span>
+            <strong>마트 상품 스캔하기 (가방 투입)</strong>
+            <p>장보기 목표 예산을 설정한 뒤, 구매할 상품을 가방 안쪽 스캐너로 스캔해 담습니다.</p>
+          </div>
+          <div class="usage-step-arrow" aria-hidden="true">→</div>
+          <div class="usage-step-item">
+            <span class="u-num">STEP 2</span>
+            <strong>클립형 디스플레이 화면</strong>
+            <p>실시간 지출과 장바구니 합계, 남은 예산, 체크리스트, 예산 초과 및 중복 구매 알림을 확인합니다.</p>
+          </div>
+          <div class="usage-step-arrow" aria-hidden="true">→</div>
+          <div class="usage-step-item">
+            <span class="u-num">STEP 3</span>
+            <strong>실시간 장보기 내역</strong>
+            <p>현재 담은 제품의 개수와 개별 가격, 총 합계를 실시간 영수증처럼 한눈에 파악합니다.</p>
+          </div>
+        </div>
+
+        <!-- 3-Column Interactive Simulator + 3D Display 6cm x 6.3cm -->
+        <div class="sim-workspace">
+          <!-- Column 1: Step 1 Mart Scan -->
+          <div class="sim-card sim-mart-col">
+            <div class="sim-card-head">
+              <div>
+                <span class="sim-step-tag">1단계</span>
+                <h3>마트 상품 스캔하기 (가방 투입)</h3>
+              </div>
+              <button type="button" class="btn-text-reset" id="simResetBtn">초기화</button>
+            </div>
+
+            <div class="budget-slider-box">
+              <div class="budget-row">
+                <label for="budgetLimitRange">장보기 목표 예산</label>
+                <strong id="budgetLimitText">₩35,000</strong>
+              </div>
+              <input type="range" id="budgetLimitRange" min="15000" max="60000" step="5000" value="35000" />
+            </div>
+
+            <p class="sim-helper">아래 상품을 클릭하면 가방 내부 바코드 스캐너가 인식합니다.</p>
+
+            <div class="mart-shelf-grid" id="martItemsGrid">
+              <!-- Populated by app.js -->
+            </div>
+
+            <div class="scanner-status-bar" id="scannerFlashBar">
+              <span class="scanner-led"></span>
+              <span id="scannerLogText">스캐너 대기 중 — 상품을 클릭해 담아보세요.</span>
+            </div>
+          </div>
+
+          <!-- Column 2: Step 2 Clip Display (Interactive 6cm x 6.3cm + 3D 360 Viewer with USB-C) -->
+          <div class="sim-card sim-display-col">
+            <div class="sim-card-head">
+              <div>
+                <span class="sim-step-tag">2단계</span>
+                <h3>클립형 디스플레이 화면</h3>
+              </div>
+              <span class="ratio-badge">6.0 × 6.3 cm</span>
+            </div>
+
+            <!-- Mode switcher: 2D Live Interactive Screen vs 3D 360 Hardware Model -->
+            <div class="display-mode-switch">
+              <button type="button" class="dmode-btn active" data-dmode="live">라이브 화면 체험</button>
+              <button type="button" class="dmode-btn" data-dmode="3d">3D 360° 외형 (C타입 단자)</button>
+            </div>
+
+            <!-- Mode A: Interactive 6:6.3 Rectangular Display -->
+            <div class="display-live-panel" id="displayLivePanel">
+              <div class="clip-hardware-mockup">
+                <div class="clip-bezel-rect">
+                  <div class="clip-lcd-screen">
+                    <div class="lcd-topbar">
+                      <span class="lcd-status" id="scrStatusTag">실시간 스캔</span>
+                      <span class="lcd-battery">USB-C · 92%</span>
+                    </div>
+                    <div class="lcd-body" id="scrBody">
+                      <!-- Dynamic JS content -->
+                    </div>
+                    <div class="lcd-tabbar">
+                      <button type="button" class="lcd-tab active" data-scrtab="budget">지출·예산</button>
+                      <button type="button" class="lcd-tab" data-scrtab="checklist">체크리스트</button>
+                      <button type="button" class="lcd-tab" data-scrtab="alerts">경고 <span class="lcd-alert-badge" id="alertCountBadge">0</span></button>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Live Warning Banner -->
+              <div class="sim-alert-banner" id="liveAlertBox" hidden>
+                <span class="alert-mark">!</span>
+                <div>
+                  <strong id="alertTitle">알림</strong>
+                  <p id="alertMessage"></p>
+                </div>
+              </div>
+            </div>
+
+            <!-- Mode B: 3D 360-Degree Display Model (6cm x 6.3cm + Clip + Bottom USB-C Port) -->
+            <div class="display-3d-panel" id="display3dPanel" hidden>
+              <div class="display3d-box">
+                <canvas id="display3dCanvas" aria-label="클립형 디스플레이 3D 360도 모델"></canvas>
+                <div class="display3d-caption" id="display3dCaption">앞면 · 가로 6cm × 세로 6.3cm 직사각형 화면</div>
+              </div>
+              <div class="display3d-angle-bar">
+                <button type="button" class="d3d-btn active" data-disp-angle="front">앞면</button>
+                <button type="button" class="d3d-btn" data-disp-angle="side">옆면 (각도조절)</button>
+                <button type="button" class="d3d-btn" data-disp-angle="back">뒷면 (클립)</button>
+                <button type="button" class="d3d-btn" data-disp-angle="bottom">밑면 (C타입 단자)</button>
+              </div>
+            </div>
+
+            <div class="display-spec-mini">
+              <span><strong>확인 가능 항목:</strong> 실시간 제품 가격 · 구매 체크리스트 · 예산 초과 및 중복 구매 경고</span>
+            </div>
+          </div>
+
+          <!-- Column 3: Step 3 Live Cart History -->
+          <div class="sim-card sim-receipt-col">
+            <div class="sim-card-head">
+              <div>
+                <span class="sim-step-tag">3단계</span>
+                <h3>실시간 장보기 내역</h3>
+              </div>
+              <span class="sync-pill">앱 실시간 연동</span>
+            </div>
+
+            <div class="receipt-items-list" id="receiptList">
+              <!-- Populated by app.js -->
+            </div>
+
+            <div class="receipt-summary-box">
+              <div class="sum-line">
+                <span>담은 제품 개수</span>
+                <strong id="totalCountText">0개</strong>
+              </div>
+              <div class="sum-line">
+                <span>세일 절약 금액</span>
+                <strong class="text-save" id="totalSavedText">-₩0</strong>
+              </div>
+              <div class="sum-line grand">
+                <span>장바구니 합계</span>
+                <strong id="totalSpentText">₩0</strong>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. Interactive Keyring Customization Studio -->
+    <section class="section-block bg-cream" id="keyring-studio">
+      <div class="container">
+        <div class="section-head-center">
+          <span class="eyebrow-tag">KEYRING CUSTOMIZER</span>
+          <h2 class="section-heading">내 취향대로 꾸며보는 키링 스튜디오</h2>
+          <p class="section-desc">
+            기본 가방 이미지에 다양한 디자인의 키링을 직접 달아보세요. 왼쪽과 오른쪽 D링에 원하는 키링을 매치해 나만의 SAVIT-BAG 스타일을 미리 확인할 수 있습니다.
+          </p>
+        </div>
+
+        <div class="keyring-studio-layout">
+          <!-- Left: Live Bag Preview with Hanging Keyrings -->
+          <div class="kr-stage-card">
+            <div class="kr-stage-topbar">
+              <div class="slot-selector">
+                <button type="button" class="slot-btn active" data-slot="left">왼쪽 D링 꾸미기</button>
+                <button type="button" class="slot-btn" data-slot="right">오른쪽 D링 꾸미기</button>
+              </div>
+              <button type="button" class="btn-text-reset" id="krClearBtn">키링 모두 빼기</button>
+            </div>
+
+            <div class="kr-bag-canvas">
+              <img class="kr-base-bag" src="assets/img/bag-base-front.png" alt="키링 커스터마이징 기본 가방 이미지" />
+              <!-- Left D-ring keyring overlay -->
+              <div class="kr-hang-slot slot-left" id="krSlotLeft">
+                <img id="krImgLeft" src="" alt="" hidden />
+              </div>
+              <!-- Right D-ring keyring overlay -->
+              <div class="kr-hang-slot slot-right" id="krSlotRight">
+                <img id="krImgRight" src="" alt="" hidden />
+              </div>
+            </div>
+
+            <div class="kr-active-summary">
+              <div class="kr-sum-chip">
+                <span>왼쪽 D링</span>
+                <strong id="krLeftName">선택 안 됨</strong>
+              </div>
+              <div class="kr-sum-chip">
+                <span>오른쪽 D링</span>
+                <strong id="krRightName">선택 안 됨</strong>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right: Keyring Picker + Recommended Sets -->
+          <div class="kr-picker-card">
+            <div class="kr-presets-bar">
+              <span class="ctrl-label">추천 키링 세트 바로 입히기</span>
+              <div class="preset-btns">
+                <button type="button" class="preset-btn" data-preset="pastel-lovely">파스텔 러블리 세트</button>
+                <button type="button" class="preset-btn" data-preset="mune-signature">MUNE 시그니처 세트</button>
+                <button type="button" class="preset-btn" data-preset="vivid-pop">비비드 포인트 세트</button>
+                <button type="button" class="preset-btn" data-preset="chic-metal">시크 메탈 · 레더 세트</button>
+              </div>
+            </div>
+
+            <div class="kr-category-tabs" role="tablist" aria-label="키링 스타일 카테고리">
+              <button type="button" class="kr-cat-btn active" data-krcat="all">전체 (31종)</button>
+              <button type="button" class="kr-cat-btn" data-krcat="signature">MUNE 로고</button>
+              <button type="button" class="kr-cat-btn" data-krcat="pastel">파스텔 스카이 (10)</button>
+              <button type="button" class="kr-cat-btn" data-krcat="vivid">비비드 컬러 (10)</button>
+              <button type="button" class="kr-cat-btn" data-krcat="chic">시크 메탈·레더 (10)</button>
+            </div>
+
+            <p class="kr-pick-guide" id="krPickGuide">현재 <strong>왼쪽 D링</strong> 위치를 선택 중입니다. 아래 키링을 클릭하면 즉시 장착됩니다.</p>
+
+            <div class="kr-grid" id="keyringGrid">
+              <!-- Populated by app.js -->
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. Smartphone App Integration (Live Interactive Demo matching fffff.png!) -->
+    <section class="section-block" id="app-demo">
+      <div class="container">
+        <div class="section-head-center">
+          <span class="eyebrow-tag">SMARTPHONE APP LIVE DEMO</span>
+          <h2 class="section-heading">스마트폰 앱으로 이어지는 스마트 소비 관리</h2>
+          <p class="section-desc">
+            가방으로 장을 본 기록은 전용 앱에 자동으로 정리됩니다. 아래 스마트폰 화면이나 왼쪽 기능 카드를 직접 클릭해 모든 기능을 체험해 보세요.
+          </p>
+        </div>
+
+        <div class="app-demo-layout">
+          <div class="app-features-col">
+            <button type="button" class="app-feat-btn active" data-apptab="home">
+              <span class="af-num">01</span>
+              <div>
+                <strong>앱 홈 · 이번 달 소비 금액 및 요약</strong>
+                <p>설정 예산 대비 현재 지출액과 진행률을 직관적으로 보여주고, 세일과 추천 소식을 한눈에 모아봅니다.</p>
+              </div>
+            </button>
+            <button type="button" class="app-feat-btn" data-apptab="history">
+              <span class="af-num">02</span>
+              <div>
+                <strong>장보기 내역 저장 · 날짜별 기록 확인</strong>
+                <p>가방에서 스캔한 장보기 내역이 날짜별로 자동 저장되어 언제 무엇을 얼마에 샀는지 바로 확인합니다.</p>
+              </div>
+            </button>
+            <button type="button" class="app-feat-btn" data-apptab="category">
+              <span class="af-num">03</span>
+              <div>
+                <strong>카테고리별 지출 분석</strong>
+                <p>식료품, 음료/간식, 생활용품 등 카테고리별 소비 비중을 원형 그래프와 상세 비율로 정리해 줍니다.</p>
+              </div>
+            </button>
+            <button type="button" class="app-feat-btn" data-apptab="sale">
+              <span class="af-num">04</span>
+              <div>
+                <strong>마트 앱 연동 · 오늘의 세일 상품 표시</strong>
+                <p>이마트, 홈플러스, 롯데마트 등 주요 마트 앱과 연동해 현재 할인 중인 상품과 행사 배지를 실시간으로 띄워줍니다.</p>
+              </div>
+            </button>
+            <button type="button" class="app-feat-btn" data-apptab="recommend">
+              <span class="af-num">05</span>
+              <div>
+                <strong>자주 사는 상품 리스트 추천 &amp; 구매 주기 알림</strong>
+                <p>우유, 바나나, 계란처럼 반복 구매하는 품목의 소진 주기에 맞춰 알림을 보내고 장바구니에 바로 추가합니다.</p>
+              </div>
+            </button>
+          </div>
+
+          <div class="app-phone-col">
+            <div class="phone-device">
+              <div class="phone-speaker"></div>
+              <div class="phone-viewport">
+                <div class="phone-statusbar">
+                  <span>9:41</span>
+                  <span class="phone-sync-badge">● SAVIT-BAG 연동됨</span>
+                </div>
+                <div class="phone-screen-body" id="phoneScreenBody">
+                  <!-- Populated dynamically by app.js matching fffff.png -->
+                </div>
+                <nav class="phone-bottom-nav" aria-label="스마트폰 앱 하단 메뉴">
+                  <button type="button" class="pnav-btn active" data-apptab="home">홈</button>
+                  <button type="button" class="pnav-btn" data-apptab="history">내역</button>
+                  <button type="button" class="pnav-btn" data-apptab="category">분석</button>
+                  <button type="button" class="pnav-btn" data-apptab="sale">세일</button>
+                  <button type="button" class="pnav-btn" data-apptab="recommend">추천</button>
+                </nav>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 8. Lifestyle & Single Package Composition Summary -->
+    <section class="section-block bg-pale" id="edition-summary">
+      <div class="container">
+        <div class="edition-summary-card">
+          <div class="edition-photo-col">
+            <img src="assets/img/lifestyle-mart.jpg" alt="마트에서 MUNE SAVIT-BAG을 들고 장을 보는 모습" />
+          </div>
+          <div class="edition-info-col">
+            <span class="eyebrow-tag">SINGLE EDITION PACKAGE</span>
+            <h2>오직 하나의 완성형 에디션</h2>
+            <p class="edition-lead">
+              MUNE SAVIT-BAG은 단일 제품으로 제공되며, 스마트 쇼핑과 나만의 커스터마이징을 바로 시작할 수 있는 모든 구성을 함께 담았습니다.
+            </p>
+            <dl class="edition-spec-list">
+              <div>
+                <dt>브랜드 / 제품명</dt>
+                <dd>MUNE / SAVIT-BAG</dd>
+              </div>
+              <div>
+                <dt>핵심 슬로건</dt>
+                <dd>Spend Smart, Live Better (현명한 소비, 더 나은 삶)</dd>
+              </div>
+              <div>
+                <dt>패키지 구성</dt>
+                <dd>가방 본체 1개(내부 바코드 스캐너 내장) · 클립형 디스플레이 1개 · 다양한 키링 세트</dd>
+              </div>
+              <div>
+                <dt>소재 사양</dt>
+                <dd>본체 나일론 퀼팅 · 손잡이 네오프렌 · 라벨 가죽</dd>
+              </div>
+              <div>
+                <dt>디스플레이 규격</dt>
+                <dd>가로 6cm × 세로 6.3cm 직사각형 · 360° 회전 및 상하 각도 조절 · 밑면 USB-C 충전</dd>
+              </div>
+            </dl>
+            <div class="edition-actions">
+              <a href="#viewer-3d" class="btn-primary-round">3D 모델 다시 보기</a>
+              <a href="#keyring-studio" class="btn-outline-round">키링 꾸며보기</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- =========================================================
+       TAB 2: PRESENTATION (PPT) WORKSPACE
+  ========================================================== -->
+  <section id="panelPresentation" class="main-panel ppt-panel" role="tabpanel" aria-labelledby="tabBtnPresentation" hidden>
+    <div class="container ppt-container">
+      <div class="ppt-header-bar">
+        <div>
+          <span class="eyebrow-tag">PRESENTATION WORKSPACE</span>
+          <h1 class="ppt-main-title">MUNE SAVIT-BAG 발표 자료 (PPT)</h1>
+          <p class="ppt-sub">제품 탭에 담지 않은 발표 목차, 기획 배경, 추가 설명이나 완성된 PPT 슬라이드 이미지를 넣어 바로 발표할 수 있는 전용 공간입니다.</p>
+        </div>
+        <div class="ppt-toolbar">
+          <label class="btn-outline-round ppt-upload-label">
+            PPT 슬라이드 이미지 추가
+            <input type="file" id="pptImageInput" accept="image/*" multiple hidden />
+          </label>
+          <button type="button" class="btn-outline-round" id="pptAddSlideBtn">+ 빈 슬라이드 추가</button>
+          <button type="button" class="btn-primary-round" id="pptFullscreenBtn">발표 전체화면</button>
+        </div>
+      </div>
+
+      <div class="ppt-workspace-grid">
+        <!-- Left: Slide Index / TOC -->
+        <aside class="ppt-sidebar" aria-label="발표 목차 및 슬라이드 목록">
+          <div class="ppt-sidebar-head">
+            <h2>발표 목차</h2>
+            <button type="button" class="btn-text-reset" id="pptResetBtn">기본 목차로</button>
+          </div>
+          <ol class="ppt-toc-list" id="pptTocList">
+            <!-- Populated by app.js -->
+          </ol>
+        </aside>
+
+        <!-- Right: Active Slide Canvas + Editor -->
+        <div class="ppt-stage-col">
+          <div class="ppt-slide-canvas" id="pptSlideCanvas">
+            <!-- Active slide rendered here -->
+          </div>
+
+          <div class="ppt-nav-controls">
+            <button type="button" class="btn-outline-round" id="pptPrevBtn">← 이전 슬라이드</button>
+            <span class="ppt-page-indicator" id="pptPageIndicator">1 / 6</span>
+            <button type="button" class="btn-outline-round" id="pptNextBtn">다음 슬라이드 →</button>
+          </div>
+
+          <div class="ppt-editor-box">
+            <div class="ppt-editor-head">
+              <h3>현재 슬라이드 내용 수정 (자동 저장)</h3>
+              <button type="button" class="btn-text-reset danger" id="pptDeleteSlideBtn">이 슬라이드 삭제</button>
+            </div>
+            <div class="ppt-editor-fields">
+              <label>
+                <span>슬라이드 제목</span>
+                <input type="text" id="pptEditTitle" placeholder="예: 01. 기획 배경 및 소비 문제 분석" />
+              </label>
+              <label>
+                <span>본문 / 핵심 내용 (줄바꿈으로 항목 구분)</span>
+                <textarea id="pptEditBody" rows="4" placeholder="발표할 핵심 포인트나 PPT 내용을 입력하세요."></textarea>
+              </label>
+              <label>
+                <span>발표자 노트 (화면에 보이지 않는 참고 메모)</span>
+                <textarea id="pptEditNotes" rows="2" placeholder="발표 시 참고할 스크립트를 적어둘 수 있습니다."></textarea>
+              </label>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="site-footer" id="siteFooter">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <span class="mini-wordmark">MUNE</span>
+        <span class="footer-slogan">Mute + New · Spend Smart, Live Better</span>
+      </div>
+      <p class="footer-meta">SAVIT-BAG Showcase · 나일론 퀼팅 · 네오프렌 핸들 · 가죽 라벨 · 내부 바코드 스캐너 · 6×6.3cm 클립 디스플레이</p>
+    </div>
+  </footer>
+
+  <!-- Three.js UMD (works over both http:// and local file://) -->
+  <script src="assets/js/three.min.js"></script>
+  <script src="assets/js/three-viewers.js"></script>
+  <script src="assets/js/app.js"></script>
+</body>
+</html>
+
